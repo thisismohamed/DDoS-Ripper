@@ -1,28 +1,59 @@
 # DDoS-Ripper
 
-A small Python project for studying network traffic behavior and socket-based load testing.
+مشروع Python لتجربة سلوك الشبكات واختبار الحمل باستخدام sockets.
 
 > [!WARNING]
-> The included software can generate high volumes of network traffic. Use it only on systems you own or have explicit permission to test. Unauthorized traffic generation or denial-of-service activity is illegal and harmful.
+> الأداة المضمنة قد تنشئ حركة مرور كبيرة جدًا. استخدمها فقط على خوادم تملكها أو لديك إذن خطي واضح واختبار محدود عليها. تشغيلها على أي خدمة عامة أو طرف ثالث دون إذن غير قانوني ومضر.
 
-## Files
+## الملفات
 
-- `DRipper.py` - Python entry point.
-- `headers.txt` - HTTP header fragments used by the project.
+- `DRipper.py`: نقطة تشغيل البرنامج.
+- `headers.txt`: مقاطع رؤوس HTTP المستخدمة من البرنامج.
 
-## Requirements
+## المتطلبات
 
 - Python 3
-- `colorama`
+- مدير الحزم `pip`
+- مكتبة `colorama`
+
+## التنصيب والاستنساخ
 
 ```bash
+git clone https://github.com/thisismohamed/DDoS-Ripper.git
+cd DDoS-Ripper
+python3 -m pip install --upgrade pip
 python3 -m pip install colorama
 ```
 
-## Responsible Use
+على Windows يمكن استخدام `py` بدلًا من `python3`:
 
-Do not run this project against public websites, third-party infrastructure, or systems without written authorization. Prefer an isolated lab environment and your own test server.
+```powershell
+git clone https://github.com/thisismohamed/DDoS-Ripper.git
+cd DDoS-Ripper
+py -m pip install --upgrade pip
+py -m pip install colorama
+```
 
-## License
+## التشغيل
 
-No license has been specified by the repository owner.
+شغل الأداة فقط في بيئة معزولة أو على خادم تجريبي تملكه. المثال التالي يشير إلى خادم محلي على المنفذ 80 بـ10 خيوط:
+
+```bash
+python3 DRipper.py 127.0.0.1 -p 80 -t 10
+```
+
+معلمات التشغيل:
+
+- `host`: عنوان المضيف أو IP المستهدف.
+- `-p` أو `--port`: منفذ الاختبار، والقيمة الافتراضية `80`.
+- `-t` أو `--thr`: عدد الخيوط، والقيمة الافتراضية `100`.
+
+يمكن إيقاف البرنامج بـ`Ctrl+C`.
+
+## الاستخدام المسؤول
+
+لا تشغّل المشروع على مواقع عامة أو بنية تحتية تابعة لأطراف أخرى أو أنظمة بلا إذن. يفضل تشغيل خادم محلي معزول واستخدام أعداد خيوط قليلة جدًا للاختبار.
+
+## الترخيص
+
+لم يتم تحديد ترخيص للمستودع.
