@@ -1,59 +1,72 @@
 # DDoS-Ripper
 
-مشروع Python لتجربة سلوك الشبكات واختبار الحمل باستخدام sockets.
+# What is a DDoS Attack?
+A Distributable Denied-of-Service (DDOS) attack server that cuts off targets or surrounding infrastructure in a flood of Internet traffic
 
-> [!WARNING]
-> الأداة المضمنة قد تنشئ حركة مرور كبيرة جدًا. استخدمها فقط على خوادم تملكها أو لديك إذن خطي واضح واختبار محدود عليها. تشغيلها على أي خدمة عامة أو طرف ثالث دون إذن غير قانوني ومضر.
+DDoS attacks achieve effectiveness using multiple compromised computer systems as a source of attack traffic. Search engines may include computers and other network resources such as IoT devices.
+From a higher level, the DDOS attack is like an unexpected traffic jam stuck on a highway, preventing regular traffic from reaching its destination.
 
-## الملفات
+## NOTE (Please, make sure you have installed python 3 )
 
-- `DRipper.py`: نقطة تشغيل البرنامج.
-- `headers.txt`: مقاطع رؤوس HTTP المستخدمة من البرنامج.
+## For Termux
+To use the DRipper type the following commands in Termux:
 
-## المتطلبات
+`pkg install git -y`
 
-- Python 3
-- مدير الحزم `pip`
-- مكتبة `colorama`
+`pkg install python -y`
 
-## التنصيب والاستنساخ
+`pkg install python3 -y`
 
-```bash
-git clone https://github.com/thisismohamed/DDoS-Ripper.git
-cd DDoS-Ripper
-python3 -m pip install --upgrade pip
-python3 -m pip install colorama
-```
+`git clone https://github.com/thisismohamed/DDoS-Ripper.git`
 
-على Windows يمكن استخدام `py` بدلًا من `python3`:
+`cd DDoS-Ripper`
+`$ ls`
 
-```powershell
-git clone https://github.com/thisismohamed/DDoS-Ripper.git
-cd DDoS-Ripper
-py -m pip install --upgrade pip
-py -m pip install colorama
-```
+`$ python3 DRipper.py` 
 
-## التشغيل
+## USGAE
+`python3 DRipper.py [ip Address] -t 135`
 
-شغل الأداة فقط في بيئة معزولة أو على خادم تجريبي تملكه. المثال التالي يشير إلى خادم محلي على المنفذ 80 بـ10 خيوط:
+`example: python3 DRipper.py 0.00.00.00 -t 135`
 
-```bash
-python3 DRipper.py 127.0.0.1 -p 80 -t 10
-```
+## For Debian-based GNU/Linux distributions
+To use the application, type in the following commands in GNU/Linux terminal.
 
-معلمات التشغيل:
+`sudo apt install git`
+`git clone https://github.com/thisismohamed/DDoS-Ripper.git`
+`cd DDoS-Ripper`
+`$ ls`
+`$ python3 DRipper.py` OR `python2 DRipper.py`
 
-- `host`: عنوان المضيف أو IP المستهدف.
-- `-p` أو `--port`: منفذ الاختبار، والقيمة الافتراضية `80`.
-- `-t` أو `--thr`: عدد الخيوط، والقيمة الافتراضية `100`.
+## For Windows
 
-يمكن إيقاف البرنامج بـ`Ctrl+C`.
+`git clone https://github.com/thisismohamed/DDoS-Ripper`
 
-## الاستخدام المسؤول
+`cd DDoS-Ripper`
+` ls`
 
-لا تشغّل المشروع على مواقع عامة أو بنية تحتية تابعة لأطراف أخرى أو أنظمة بلا إذن. يفضل تشغيل خادم محلي معزول واستخدام أعداد خيوط قليلة جدًا للاختبار.
+`python3 DRipper.py` OR `python DRipper.py`
 
-## الترخيص
+`python3 DRipper.py [ip Address] -t 135`
 
-لم يتم تحديد ترخيص للمستودع.
+`example: python3 DRipper.py 0.00.00.00 -t 135`
+
+## For MacOS
+
+Install Brew and Install dependencies (python 3)
+
+# Note:
+If you find any problems than please write on issue github and to our Telegram Group. Don't use for revenge! Make sure your anonymity!
+It's made for just testing purpose.
+We are not responsible for any abuse or damage caused by this program. Only for Educational Purpose.
+Thanks.
+
+## Requirments ▶
+
+●🖥Linux OS( Kali 🐉 Ubuntu )
+
+●📱Termux >
+
+●🖥Windows
+
+●🖥MAC
